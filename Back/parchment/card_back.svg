@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="827" height="1417" viewBox="0 0 827 1417" role="img">
+  <title>Token Arcana · Card Back (Parchment Edition)</title>
+  <rect width="827" height="1417" fill="#f6f1e5"/>
+
+  <!-- Signature hole_cards double rounded borders + hairline inner frame -->
+  <rect x="14" y="14" width="799" height="1389" rx="32" fill="#f6f1e5" stroke="#20211f" stroke-width="2.4"/>
+  <rect x="30" y="30" width="767" height="1357" rx="19" fill="none" stroke="#20211f" stroke-width="0.8"/>
+  <rect x="44" y="44" width="739" height="1329" rx="12" fill="none" stroke="#20211f" stroke-width="0.55" stroke-dasharray="3 3" opacity="0.55"/>
+
+  <!-- Four corner star medallions -->
+  <g id="corners">
+    <path d="M62.00,51.00 L63.98,60.02 L73.00,62.00 L63.98,63.98 L62.00,73.00 L60.02,63.98 L51.00,62.00 L60.02,60.02 Z" fill="#a32c2c" opacity="0.9"/> <circle cx="62" cy="62" r="16" fill="none" stroke="#20211f" stroke-width="0.65" opacity="0.55"/> <path d="M765.00,51.00 L766.98,60.02 L776.00,62.00 L766.98,63.98 L765.00,73.00 L763.02,63.98 L754.00,62.00 L763.02,60.02 Z" fill="#a32c2c" opacity="0.9"/> <circle cx="765" cy="62" r="16" fill="none" stroke="#20211f" stroke-width="0.65" opacity="0.55"/> <path d="M62.00,1344.00 L63.98,1353.02 L73.00,1355.00 L63.98,1356.98 L62.00,1366.00 L60.02,1356.98 L51.00,1355.00 L60.02,1353.02 Z" fill="#a32c2c" opacity="0.9"/> <circle cx="62" cy="1355" r="16" fill="none" stroke="#20211f" stroke-width="0.65" opacity="0.55"/> <path d="M765.00,1344.00 L766.98,1353.02 L776.00,1355.00 L766.98,1356.98 L765.00,1366.00 L763.02,1356.98 L754.00,1355.00 L763.02,1353.02 Z" fill="#a32c2c" opacity="0.9"/> <circle cx="765" cy="1355" r="16" fill="none" stroke="#20211f" stroke-width="0.65" opacity="0.55"/>
+  </g>
+
+  <!-- Symmetrical side hairlines -->
+  <g id="sides">
+    <path d="M76.00,698.50 L78.12,706.38 L86.00,708.50 L78.12,710.62 L76.00,718.50 L73.88,710.62 L66.00,708.50 L73.88,706.38 Z" fill="#a32c2c" opacity="0.85"/> <line x1="76" y1="488.50" x2="76" y2="686.50" stroke="#20211f" stroke-width="0.7" opacity="0.45"/> <line x1="76" y1="730.50" x2="76" y2="928.50" stroke="#20211f" stroke-width="0.7" opacity="0.45"/> <path d="M751.00,698.50 L753.12,706.38 L761.00,708.50 L753.12,710.62 L751.00,718.50 L748.88,710.62 L741.00,708.50 L748.88,706.38 Z" fill="#a32c2c" opacity="0.85"/> <line x1="751" y1="488.50" x2="751" y2="686.50" stroke="#20211f" stroke-width="0.7" opacity="0.45"/> <line x1="751" y1="730.50" x2="751" y2="928.50" stroke="#20211f" stroke-width="0.7" opacity="0.45"/>
+  </g>
+
+  <!-- Top & bottom 180-deg symmetrical astrolabe domes -->
+  <g id="top-dome">
+    <path d="M 178.50 342.00 A 235 235 0 0 1 648.50 342.00" fill="none" stroke="#20211f" stroke-width="1.0" opacity="0.85"/>
+    <path d="M 195.50 342.00 A 218 218 0 0 1 631.50 342.00" fill="none" stroke="#20211f" stroke-width="0.65" opacity="0.55"/>
+    <path d="M 248.50 342.00 A 165 165 0 0 1 578.50 342.00" fill="none" stroke="#20211f" stroke-width="0.85" opacity="0.8"/>
+    <path d="M 301.50 342.00 A 112 112 0 0 1 525.50 342.00" fill="none" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="632.61" y1="313.15" x2="646.49" y2="311.33" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="624.07" y1="285.58" x2="640.49" y2="281.18" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="617.68" y1="257.43" x2="630.61" y2="252.07" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="602.29" y1="233.00" x2="617.02" y2="224.50" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="588.83" y1="207.46" x2="599.94" y2="198.94" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="567.65" y1="187.85" x2="579.67" y2="175.83" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="548.04" y1="166.67" x2="556.56" y2="155.56" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="522.50" y1="153.21" x2="531.00" y2="138.48" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="498.07" y1="137.82" x2="503.43" y2="124.89" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="469.92" y1="131.43" x2="474.32" y2="115.01" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="442.35" y1="122.89" x2="444.17" y2="109.01" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="413.50" y1="124.00" x2="413.50" y2="107.00" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="384.65" y1="122.89" x2="382.83" y2="109.01" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="357.08" y1="131.43" x2="352.68" y2="115.01" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="328.93" y1="137.82" x2="323.57" y2="124.89" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="304.50" y1="153.21" x2="296.00" y2="138.48" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="278.96" y1="166.67" x2="270.44" y2="155.56" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="259.35" y1="187.85" x2="247.33" y2="175.83" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="238.17" y1="207.46" x2="227.06" y2="198.94" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="224.71" y1="233.00" x2="209.98" y2="224.50" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="209.32" y1="257.43" x2="196.39" y2="252.07" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="202.93" y1="285.58" x2="186.51" y2="281.18" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="194.39" y1="313.15" x2="180.51" y2="311.33" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <circle cx="599.71" cy="299.50" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="585.59" cy="259.13" r="3.2" fill="#f6f1e5" stroke="#20211f" stroke-width="1.0" opacity="0.82"/>
+    <circle cx="562.83" cy="222.91" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="532.59" cy="192.67" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="496.37" cy="169.91" r="3.2" fill="#f6f1e5" stroke="#20211f" stroke-width="1.0" opacity="0.82"/>
+    <circle cx="456.00" cy="155.79" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="413.50" cy="151.00" r="3.2" fill="#f6f1e5" stroke="#20211f" stroke-width="1.0" opacity="0.82"/>
+    <circle cx="371.00" cy="155.79" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="330.63" cy="169.91" r="3.2" fill="#f6f1e5" stroke="#20211f" stroke-width="1.0" opacity="0.82"/>
+    <circle cx="294.41" cy="192.67" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="264.17" cy="222.91" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="241.41" cy="259.13" r="3.2" fill="#f6f1e5" stroke="#20211f" stroke-width="1.0" opacity="0.82"/>
+    <circle cx="227.29" cy="299.50" r="3.2" fill="#20211f" opacity="0.82"/>
+    <path d="M413.50,190.00 L416.05,201.45 L427.50,204.00 L416.05,206.55 L413.50,218.00 L410.95,206.55 L399.50,204.00 L410.95,201.45 Z" fill="#a32c2c"/>
+    <circle cx="413.50" cy="204.00" r="22" fill="none" stroke="#20211f" stroke-width="0.75" opacity="0.7"/>
+    <line x1="158.50" y1="342.00" x2="395.50" y2="342.00" stroke="#20211f" stroke-width="0.8" opacity="0.6"/>
+    <line x1="431.50" y1="342.00" x2="668.50" y2="342.00" stroke="#20211f" stroke-width="0.8" opacity="0.6"/>
+    <path d="M413.50,334.00 L415.76,339.74 L421.50,342.00 L415.76,344.26 L413.50,350.00 L411.24,344.26 L405.50,342.00 L411.24,339.74 Z" fill="#a32c2c" opacity="0.9"/>
+  </g>
+  <g id="bottom-dome">
+    <path d="M 178.50 1075.00 A 235 235 0 0 0 648.50 1075.00" fill="none" stroke="#20211f" stroke-width="1.0" opacity="0.85"/>
+    <path d="M 195.50 1075.00 A 218 218 0 0 0 631.50 1075.00" fill="none" stroke="#20211f" stroke-width="0.65" opacity="0.55"/>
+    <path d="M 248.50 1075.00 A 165 165 0 0 0 578.50 1075.00" fill="none" stroke="#20211f" stroke-width="0.85" opacity="0.8"/>
+    <path d="M 301.50 1075.00 A 112 112 0 0 0 525.50 1075.00" fill="none" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="632.61" y1="1103.85" x2="646.49" y2="1105.67" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="624.07" y1="1131.42" x2="640.49" y2="1135.82" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="617.68" y1="1159.57" x2="630.61" y2="1164.93" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="602.29" y1="1184.00" x2="617.02" y2="1192.50" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="588.83" y1="1209.54" x2="599.94" y2="1218.06" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="567.65" y1="1229.15" x2="579.67" y2="1241.17" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="548.04" y1="1250.33" x2="556.56" y2="1261.44" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="522.50" y1="1263.79" x2="531.00" y2="1278.52" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="498.07" y1="1279.18" x2="503.43" y2="1292.11" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="469.92" y1="1285.57" x2="474.32" y2="1301.99" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="442.35" y1="1294.11" x2="444.17" y2="1307.99" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="413.50" y1="1293.00" x2="413.50" y2="1310.00" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="384.65" y1="1294.11" x2="382.83" y2="1307.99" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="357.08" y1="1285.57" x2="352.68" y2="1301.99" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="328.93" y1="1279.18" x2="323.57" y2="1292.11" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="304.50" y1="1263.79" x2="296.00" y2="1278.52" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="278.96" y1="1250.33" x2="270.44" y2="1261.44" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="259.35" y1="1229.15" x2="247.33" y2="1241.17" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="238.17" y1="1209.54" x2="227.06" y2="1218.06" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="224.71" y1="1184.00" x2="209.98" y2="1192.50" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="209.32" y1="1159.57" x2="196.39" y2="1164.93" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="202.93" y1="1131.42" x2="186.51" y2="1135.82" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <line x1="194.39" y1="1103.85" x2="180.51" y2="1105.67" stroke="#20211f" stroke-width="0.7" opacity="0.65"/>
+    <circle cx="599.71" cy="1117.50" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="585.59" cy="1157.87" r="3.2" fill="#f6f1e5" stroke="#20211f" stroke-width="1.0" opacity="0.82"/>
+    <circle cx="562.83" cy="1194.09" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="532.59" cy="1224.33" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="496.37" cy="1247.09" r="3.2" fill="#f6f1e5" stroke="#20211f" stroke-width="1.0" opacity="0.82"/>
+    <circle cx="456.00" cy="1261.21" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="413.50" cy="1266.00" r="3.2" fill="#f6f1e5" stroke="#20211f" stroke-width="1.0" opacity="0.82"/>
+    <circle cx="371.00" cy="1261.21" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="330.63" cy="1247.09" r="3.2" fill="#f6f1e5" stroke="#20211f" stroke-width="1.0" opacity="0.82"/>
+    <circle cx="294.41" cy="1224.33" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="264.17" cy="1194.09" r="3.2" fill="#20211f" opacity="0.82"/>
+    <circle cx="241.41" cy="1157.87" r="3.2" fill="#f6f1e5" stroke="#20211f" stroke-width="1.0" opacity="0.82"/>
+    <circle cx="227.29" cy="1117.50" r="3.2" fill="#20211f" opacity="0.82"/>
+    <path d="M413.50,1199.00 L416.05,1210.45 L427.50,1213.00 L416.05,1215.55 L413.50,1227.00 L410.95,1215.55 L399.50,1213.00 L410.95,1210.45 Z" fill="#a32c2c"/>
+    <circle cx="413.50" cy="1213.00" r="22" fill="none" stroke="#20211f" stroke-width="0.75" opacity="0.7"/>
+    <line x1="158.50" y1="1075.00" x2="395.50" y2="1075.00" stroke="#20211f" stroke-width="0.8" opacity="0.6"/>
+    <line x1="431.50" y1="1075.00" x2="668.50" y2="1075.00" stroke="#20211f" stroke-width="0.8" opacity="0.6"/>
+    <path d="M413.50,1067.00 L415.76,1072.74 L421.50,1075.00 L415.76,1077.26 L413.50,1083.00 L411.24,1077.26 L405.50,1075.00 L411.24,1072.74 Z" fill="#a32c2c" opacity="0.9"/>
+  </g>
+
+  <!-- Connecting axis spines -->
+  <g id="spines">
+    
+    <line x1="405.50" y1="365" x2="405.50" y2="452" stroke="#20211f" stroke-width="0.7" opacity="0.5"/>
+    <line x1="421.50" y1="365" x2="421.50" y2="452" stroke="#20211f" stroke-width="0.7" opacity="0.5"/>
+    <line x1="413.50" y1="365" x2="413.50" y2="452" stroke="#a32c2c" stroke-width="0.85" opacity="0.8"/>
+    <line x1="405.50" y1="1052" x2="405.50" y2="965" stroke="#20211f" stroke-width="0.7" opacity="0.5"/>
+    <line x1="421.50" y1="1052" x2="421.50" y2="965" stroke="#20211f" stroke-width="0.7" opacity="0.5"/>
+    <line x1="413.50" y1="1052" x2="413.50" y2="965" stroke="#a32c2c" stroke-width="0.85" opacity="0.8"/>
+    
+  </g>
+
+  <!-- Center Neural Astrolabe Medallion -->
+  <g id="center-medallion">
+    <g stroke="#20211f" stroke-width="0.75" opacity="0.65">
+      <line x1="611.50" y1="708.50" x2="659.50" y2="708.50"/> <line x1="607.70" y1="747.13" x2="636.88" y2="752.93"/> <line x1="596.43" y1="784.27" x2="640.77" y2="802.64"/> <line x1="578.13" y1="818.50" x2="602.88" y2="835.04"/> <line x1="553.51" y1="848.51" x2="587.45" y2="882.45"/> <line x1="523.50" y1="873.13" x2="540.04" y2="897.88"/> <line x1="489.27" y1="891.43" x2="507.64" y2="935.77"/> <line x1="452.13" y1="902.70" x2="457.93" y2="931.88"/> <line x1="413.50" y1="906.50" x2="413.50" y2="954.50"/> <line x1="374.87" y1="902.70" x2="369.07" y2="931.88"/> <line x1="337.73" y1="891.43" x2="319.36" y2="935.77"/> <line x1="303.50" y1="873.13" x2="286.96" y2="897.88"/> <line x1="273.49" y1="848.51" x2="239.55" y2="882.45"/> <line x1="248.87" y1="818.50" x2="224.12" y2="835.04"/> <line x1="230.57" y1="784.27" x2="186.23" y2="802.64"/> <line x1="219.30" y1="747.13" x2="190.12" y2="752.93"/> <line x1="215.50" y1="708.50" x2="167.50" y2="708.50"/> <line x1="219.30" y1="669.87" x2="190.12" y2="664.07"/> <line x1="230.57" y1="632.73" x2="186.23" y2="614.36"/> <line x1="248.87" y1="598.50" x2="224.12" y2="581.96"/> <line x1="273.49" y1="568.49" x2="239.55" y2="534.55"/> <line x1="303.50" y1="543.87" x2="286.96" y2="519.12"/> <line x1="337.73" y1="525.57" x2="319.36" y2="481.23"/> <line x1="374.87" y1="514.30" x2="369.07" y2="485.12"/> <line x1="413.50" y1="510.50" x2="413.50" y2="462.50"/> <line x1="452.13" y1="514.30" x2="457.93" y2="485.12"/> <line x1="489.27" y1="525.57" x2="507.64" y2="481.23"/> <line x1="523.50" y1="543.87" x2="540.04" y2="519.12"/> <line x1="553.51" y1="568.49" x2="587.45" y2="534.55"/> <line x1="578.13" y1="598.50" x2="602.88" y2="581.96"/> <line x1="596.43" y1="632.73" x2="640.77" y2="614.36"/> <line x1="607.70" y1="669.87" x2="636.88" y2="664.07"/>
+    </g>
+    <circle cx="413.50" cy="708.50" r="204" fill="#f6f1e5" stroke="#20211f" stroke-width="1.35"/>
+    <circle cx="413.50" cy="708.50" r="196" fill="none" stroke="#20211f" stroke-width="0.65" opacity="0.7"/>
+    <circle cx="413.50" cy="708.50" r="178" fill="none" stroke="#20211f" stroke-width="0.9" opacity="0.85"/>
+    <g stroke="#20211f" stroke-width="0.55" opacity="0.32">
+      <line x1="413.50" y1="530.50" x2="539.37" y2="582.63"/> <line x1="413.50" y1="530.50" x2="591.50" y2="708.50"/> <line x1="413.50" y1="530.50" x2="539.37" y2="834.37"/> <line x1="413.50" y1="530.50" x2="413.50" y2="886.50"/> <line x1="413.50" y1="530.50" x2="287.63" y2="834.37"/> <line x1="413.50" y1="530.50" x2="235.50" y2="708.50"/> <line x1="413.50" y1="530.50" x2="287.63" y2="582.63"/> <line x1="539.37" y1="582.63" x2="591.50" y2="708.50"/> <line x1="539.37" y1="582.63" x2="539.37" y2="834.37"/> <line x1="539.37" y1="582.63" x2="413.50" y2="886.50"/> <line x1="539.37" y1="582.63" x2="287.63" y2="834.37"/> <line x1="539.37" y1="582.63" x2="235.50" y2="708.50"/> <line x1="539.37" y1="582.63" x2="287.63" y2="582.63"/> <line x1="591.50" y1="708.50" x2="539.37" y2="834.37"/> <line x1="591.50" y1="708.50" x2="413.50" y2="886.50"/> <line x1="591.50" y1="708.50" x2="287.63" y2="834.37"/> <line x1="591.50" y1="708.50" x2="235.50" y2="708.50"/> <line x1="591.50" y1="708.50" x2="287.63" y2="582.63"/> <line x1="539.37" y1="834.37" x2="413.50" y2="886.50"/> <line x1="539.37" y1="834.37" x2="287.63" y2="834.37"/> <line x1="539.37" y1="834.37" x2="235.50" y2="708.50"/> <line x1="539.37" y1="834.37" x2="287.63" y2="582.63"/> <line x1="413.50" y1="886.50" x2="287.63" y2="834.37"/> <line x1="413.50" y1="886.50" x2="235.50" y2="708.50"/> <line x1="413.50" y1="886.50" x2="287.63" y2="582.63"/> <line x1="287.63" y1="834.37" x2="235.50" y2="708.50"/> <line x1="287.63" y1="834.37" x2="287.63" y2="582.63"/> <line x1="235.50" y1="708.50" x2="287.63" y2="582.63"/>
+    </g>
+    <circle cx="413.50" cy="708.50" r="132" fill="#f6f1e5" stroke="#20211f" stroke-width="0.8" opacity="0.9"/>
+    <circle cx="413.50" cy="530.50" r="6.5" fill="#f6f1e5" stroke="#20211f" stroke-width="1.3"/><circle cx="413.50" cy="530.50" r="2.4" fill="#a32c2c"/>
+    <circle cx="539.37" cy="582.63" r="6.5" fill="#f6f1e5" stroke="#20211f" stroke-width="1.3"/><circle cx="539.37" cy="582.63" r="2.4" fill="#a32c2c"/>
+    <circle cx="591.50" cy="708.50" r="6.5" fill="#f6f1e5" stroke="#20211f" stroke-width="1.3"/><circle cx="591.50" cy="708.50" r="2.4" fill="#a32c2c"/>
+    <circle cx="539.37" cy="834.37" r="6.5" fill="#f6f1e5" stroke="#20211f" stroke-width="1.3"/><circle cx="539.37" cy="834.37" r="2.4" fill="#a32c2c"/>
+    <circle cx="413.50" cy="886.50" r="6.5" fill="#f6f1e5" stroke="#20211f" stroke-width="1.3"/><circle cx="413.50" cy="886.50" r="2.4" fill="#a32c2c"/>
+    <circle cx="287.63" cy="834.37" r="6.5" fill="#f6f1e5" stroke="#20211f" stroke-width="1.3"/><circle cx="287.63" cy="834.37" r="2.4" fill="#a32c2c"/>
+    <circle cx="235.50" cy="708.50" r="6.5" fill="#f6f1e5" stroke="#20211f" stroke-width="1.3"/><circle cx="235.50" cy="708.50" r="2.4" fill="#a32c2c"/>
+    <circle cx="287.63" cy="582.63" r="6.5" fill="#f6f1e5" stroke="#20211f" stroke-width="1.3"/><circle cx="287.63" cy="582.63" r="2.4" fill="#a32c2c"/>
+    
+    <!-- Möbius crossed ellipses -->
+    <ellipse cx="413.50" cy="708.50" rx="126" ry="54" transform="rotate(30 413.50 708.50)"
+             fill="none" stroke="#20211f" stroke-width="1.15" opacity="0.8"/>
+    <ellipse cx="413.50" cy="708.50" rx="126" ry="54" transform="rotate(-30 413.50 708.50)"
+             fill="none" stroke="#20211f" stroke-width="1.15" opacity="0.8"/>
+    <!-- Central Neural All-Seeing Eye -->
+    <path d="M 319.50 708.50 Q 413.50 638.50 507.50 708.50 Q 413.50 778.50 319.50 708.50 Z"
+          fill="#f6f1e5" stroke="#20211f" stroke-width="2.0"/>
+    <path d="M 337.50 708.50 Q 413.50 656.50 489.50 708.50 Q 413.50 760.50 337.50 708.50 Z"
+          fill="none" stroke="#20211f" stroke-width="0.8" opacity="0.7"/>
+    <circle cx="413.50" cy="708.50" r="30" fill="#f6f1e5" stroke="#20211f" stroke-width="1.5"/>
+    <circle cx="413.50" cy="708.50" r="22" fill="none" stroke="#20211f" stroke-width="0.7" stroke-dasharray="2.5 2.5"/>
+    <path d="M413.50,692.50 L416.89,705.11 L429.50,708.50 L416.89,711.89 L413.50,724.50 L410.11,711.89 L397.50,708.50 L410.11,705.11 Z" fill="#a32c2c"/>
+    <circle cx="413.50" cy="708.50" r="3.2" fill="#f6f1e5"/>
+    
+  </g>
+</svg>

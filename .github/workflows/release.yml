@@ -1,0 +1,49 @@
+# 推 v 开头的 tag（git tag v1.0.0 && git push origin v1.0.0）时，用 22 张 card.svg 和两版牌背出两份 PDF，发到同名 Release。
+# 在 Actions 页面手动运行只出 PDF、存成本次运行的附件，不发版，用来先看效果。
+# 全部字体已以 WOFF 子集形式内嵌进每张 card.svg，在 Linux 无头 Chromium 上即可无损精确渲染。
+name: Release PDFs
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 安装 Pillow 与 Playwright Chromium
+        run: |
+          python -m pip install --quiet pillow playwright
+          python -m playwright install --with-deps chromium
+
+      - name: 出 PDF
+        run: python .github/scripts/build_pdfs.py --out dist
+
+      - name: 存为运行附件
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: pdfs
+          path: dist/*.pdf
+
+      - name: 发到 Release
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/*.pdf --clobber
+          else
+            gh release create "$TAG" dist/*.pdf --title "$TAG" --generate-notes
+          fi
