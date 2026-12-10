@@ -1,0 +1,1 @@
+# Tarot-For-AI
