@@ -1,6 +1,6 @@
 # 只进 git：牌面上实际用到的插画素材、文案（copy.txt）、自包含成图（card.svg），
-# 牌背（Back/）、缩略图（thumbs/）、README、LICENSE 和出 PDF 的 CI（.github/）。
-# 没用到的备选插画、底稿、旧版本只留在本地；PDF 由 CI 推 tag 时生成，发在 Release 里，不进 git。
+# 牌背（Back/）、缩略图（thumbs/）、历史旧版归档（old-cards/）、README、LICENSE 和出 PDF 的 CI（.github/）。
+# PDF 由 CI 推 tag 时生成，发在 Release 里，不进 git。
 *
 !*/
 !/.gitignore
@@ -76,3 +76,8 @@
 !/21_*/copy.txt
 !/21_*/card.svg
 !/21_*/assets/illustration.png
+!/old-cards/README.md
+!/old-cards/thumbs/*.jpg
+!/old-cards/*/copy.txt
+!/old-cards/*/card.svg
+!/old-cards/*/assets/illustration.png

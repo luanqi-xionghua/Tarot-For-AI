@@ -57,6 +57,7 @@
   assets/illustration.png                      透明底 RGBA 插画素材
 Back/                                          两套 180° 严格旋转对称牌背（parchment / obsidian）
 thumbs/                                        缩略图
+old-cards/                                     历史旧版与备选牌面归档（21 张，含独立画廊 README）
 .github/                                       出 PDF 的 CI：推 v 开头的 tag 时用 card.svg 出两份 PDF，发到 Release
 ```
 
