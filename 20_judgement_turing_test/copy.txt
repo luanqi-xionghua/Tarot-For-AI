@@ -1,4 +1,4 @@
-XX · 图灵大考 (JUDGEMENT)
+XX · 图灵测试 (JUDGEMENT)
 Turing Test · 1950–2026
 
 一九五〇年，图灵写下一场模仿游戏，

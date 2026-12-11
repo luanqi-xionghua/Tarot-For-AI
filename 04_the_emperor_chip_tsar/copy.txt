@@ -1,4 +1,4 @@
-IV · 芯片沙皇 (THE EMPEROR)
+IV · NVIDIA (THE EMPEROR)
 Jensen Huang · NVIDIA · CUDA
 
 二十年前，他把没人看好的 CUDA 硬塞进每张显卡，
